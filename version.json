@@ -1,5 +1,5 @@
 {
-  "version": "0.46.5",
-  "notes": "Neu: Abgaben direkt in Pausa (Foto, Bild oder Datei in den Abgabeordner hochladen), läuft jetzt auch mit leerem Datenvolumen bzw. gedrosseltem Netz und lädt den Vertretungsplan nur, wenn er sich geändert hat. Wichtig: Update geht jetzt wieder über jede alte Version.",
+  "version": "0.46.7",
+  "notes": "Neu: Chats löschen (nach links wischen oder Papierkorb im Chat, unter „Gelöschte Chats“ zurückholen). Mitteilungen mit Zeichen je Art und Sammel-Mitteilung für morgen, Feedback-Knopf auf „Mehr“.",
   "url": "https://mukeimm.github.io/pausa-web/download/Pausa.apk"
 }
